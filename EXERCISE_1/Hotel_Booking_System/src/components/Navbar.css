@@ -1,0 +1,43 @@
+.navbar {
+  background-color: lightseagreen;
+  border-bottom: 1px solid #178b85;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--white);
+}
+
+.navbar-links {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.navbar-link {
+  color: #e6f7f6;
+}
+
+.navbar-link.active {
+  font-weight: bold;
+  color: var(--white);
+}
+
+.navbar .btn-outline {
+  border-color: var(--white);
+  color: var(--white);
+}
+
+.navbar-brand-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.logout-btn {
+  padding: 0.5rem 1rem;
+}

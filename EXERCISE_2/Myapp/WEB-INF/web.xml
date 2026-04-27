@@ -1,0 +1,13 @@
+<web-app>
+<welcome-file-list>
+<welcome-file>index.html</welcome-file>
+</welcome-file-list>
+<servlet>
+<servlet-name>RoomRentServlet</servlet-name>
+<servlet-class>RoomRentServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<servlet-name>RoomRentServlet</servlet-name>
+<url-pattern>/RoomRentServlet</url-pattern>
+</servlet-mapping>
+</web-app>

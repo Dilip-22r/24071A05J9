@@ -1,0 +1,32 @@
+.booking-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.summary-card {
+  background-color: var(--secondary);
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 15px;
+  border-top: 1px solid #cbd5e0;
+  padding-top: 10px;
+}
+
+.summary-room-title {
+  color: var(--white);
+  margin: 1rem 0;
+}
